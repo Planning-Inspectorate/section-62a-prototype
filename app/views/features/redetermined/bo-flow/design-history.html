@@ -1,0 +1,142 @@
+{% extends "layouts/main.njk" %}
+
+{% block pageTitle %}
+ Redetermined design history
+{% endblock %}
+
+{% block beforeContent %}
+
+{{ govukBreadcrumbs({
+  items: [
+    {
+      text: "Upcoming features",
+      href: "/index#features"
+    },
+    {
+      text: "Feature: Redetermined cases",
+      href: "/features/redetermined/index"
+    },
+    {
+      text: "Redetermined design history"
+    }
+  ]
+}) }}
+
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+
+  <h1 class="govuk-heading-l">Redetermined design history</h1>
+
+  <p class="govuk-body">
+    <a href="https://app.mural.co/t/allpins6990/m/allpins6990/1778077962144/14f49df571a9a64f59d41d88d237dab2f664e4e5?wid=2-1795450874668" target="_blank">Mural link</a>
+    <br>
+    <a href="https://pins-ds.atlassian.net.mcas.ms/browse/PEAS-744" target="_blank">Redetermination ticket</a>
+    <br>
+    <a href="https://pins-ds.atlassian.net.mcas.ms/browse/PEAS-602" target="_blank">Original decision date ticket</a>
+  </p>
+
+  <p class="govuk-body">This page shows the design history for the process to redetermine a case.
+  </p>
+
+    <h2 class="govuk-heading-m">Design history</h2>
+
+    <div class="govuk-accordion" data-module="govuk-accordion" id="accordion-default" data-remember-expanded="false">
+        <div class="govuk-accordion__section">
+            <div class="govuk-accordion__section-header">
+            <h2 class="govuk-accordion__section-heading">
+                <span class="govuk-accordion__section-button" id="accordion-default-heading-1">
+                Version 1
+                </span>
+            </h2>
+            </div>
+            <div id="accordion-default-content-1" class="govuk-accordion__section-content">
+
+            <strong class="govuk-tag govuk-tag--blue govuk-!-margin-bottom-3" style="max-width: none; white-space: nowrap; margin-right: 4px;">Created on 23 Nov 2026</strong>
+            <strong class="govuk-tag govuk-tag--green govuk-!-margin-bottom-3" style="max-width: none; white-space: nowrap;">Reviewed on 30 Nov 2026</strong>
+
+                <p class="govuk-body">This flow allows the user to redetermine a case once the status is set to 'Under High Court Team', and the redetermine case action button is clicked.
+
+                <ol class="govuk-list govuk-list--number">
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/01-status-change">Changing the status to Under High Court Team</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/02-redetermination-button-on-case-details">Redetermination button on case details</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/03-redetermination-warning">Redetermination warning page</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/04-case-redetermined">Case redetermined</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/05-view-documents">View documents on redetermined case</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/06-published-documents">Published documents on redetermined case</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/07-planning-application-folder">Planning application folder</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v1/08-rd-case">View the new case</a>
+                    </li>
+                </ol>
+
+        </div>
+    </div>
+
+        <div class="govuk-accordion__section">
+            <div class="govuk-accordion__section-header">
+            <h2 class="govuk-accordion__section-heading">
+                <span class="govuk-accordion__section-button" id="accordion-default-heading-1">
+                Version 2
+                </span>
+            </h2>
+            </div>
+            <div id="accordion-default-content-1" class="govuk-accordion__section-content">
+
+            <strong class="govuk-tag govuk-tag--blue govuk-!-margin-bottom-3" style="max-width: none; white-space: nowrap; margin-right: 4px;">Created on 3 Dec 2026</strong>
+
+                <p class="govuk-body">After reviewing V1 with the S62A and Crown team, the redetermination status is now removed as an option to select (1) and the banner to view the original case now combines the reference and link together (8).
+                </p>
+
+                <ol class="govuk-list govuk-list--number">
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/01-status-change">Changing the status to Under High Court Team</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/02-redetermination-button-on-case-details">Redetermination button on case details</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/03-redetermination-warning">Redetermination warning page</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/04-case-redetermined">Case redetermined</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/05-view-documents">View documents on redetermined case</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/06-published-documents">Published documents on redetermined case</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/07-planning-application-folder">Planning application folder</a>
+                    </li>
+                    <li>
+                        <a class="govuk-body" href="/features/redetermined/bo-flow/v2/08-rd-case">View the new case</a>
+                    </li>
+                </ol>
+
+        </div>
+
+
+
+    
+
+
+{% endblock %}

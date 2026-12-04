@@ -1,13 +1,13 @@
 {% extends "layouts/new/back-office.html" %}
-{% set currentPage = "overview" %}
+{% set currentPage = "details" %}
 
 {% set currentCase = {
-  reference: "S62A/2026/0000001/RD",
+  reference: "S62A/2026/0000001",
   applicationStage: "Application"
 } %}
 
 {% block pageTitle %}
-  S62A/2026/0000001/RD - Case Details - Manage Planning Applications
+  S62A/2026/0000001 - Case Details - Manage Planning Applications
 {% endblock %}
 
 {% block beforeContent %}
@@ -119,17 +119,14 @@
 
 <div class="govuk-grid-row">
 	<div class="govuk-grid-column-two-thirds">
-        <div class="govuk-notification-banner govuk-notification-banner" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+        <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner" data-govuk-notification-banner-init="">
             <div class="govuk-notification-banner__header">
                 <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
-                Important
+                Success
                 </h2>
             </div>
             <div class="govuk-notification-banner__content">
-                <ul class="govuk-list govuk-list--bullet">
-                    <li><p class="govuk-body">This case is a redetermination of S62A/2026/0000001.</p></li>
-                    <li><p class="govuk-body"><a href="/features/redetermined/bo-flow/04-case-redetermined" class="govuk-link govuk-link--no-visited-state">View the original case</a></p></li>
-                </ul>
+                <ul class="govuk-list govuk-list--bullet"><li><p class="govuk-body">Application has been updated.</p></li><li><p class="govuk-body">Any updates made to this case will be automatically published.</p></li></ul>
             </div>
         </div>
     </div>
@@ -139,7 +136,7 @@
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-full govuk-!-margin-bottom-3">
     <h1 class="govuk-heading-l">
-      S62A/2026/0000001/RD
+      S62A/2026/0000001
     </h1>
 
       <div class="govuk-button-group">
@@ -152,8 +149,15 @@
             
       {{ govukButton({
         id: "publish-button",
-        text: "Publish application",
-        classes: "govuk-button"
+        text: "Unpublish application",
+        classes: "govuk-button--warning"
+      }) }}
+
+      {{ govukButton({
+        id: "redetermine-button",
+        text: "Redetermine application",
+        classes: "govuk-button--secondary",
+        href: "/features/redetermined/bo-flow/v1/03-redetermination-warning"
       }) }}
 
       </div>
@@ -168,94 +172,57 @@
     
         <dl class="govuk-summary-list">
 
-          <div class="govuk-summary-list__row govuk-summary-list__row--no-actions">
-            <dt class="govuk-summary-list__key">Case reference</dt>
-            <dd class="govuk-summary-list__value">S62A/2026/0000001/RD</dd>
-          </div>
-
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Development description</dt>
-            <dd class="govuk-summary-list__value">100 dwellings</dd>
-            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
-          </div>
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Likely issues</dt>
-            <dd class="govuk-summary-list__value">Spiked nails in flooring</dd>
-            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
-          </div>
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Application type</dt>
-            <dd class="govuk-summary-list__value">Planning permission</dd>
-            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
-          </div>
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Application phase</dt>
-            <dd class="govuk-summary-list__value">Application</dd>
-          </div>
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Specialism</dt>
+            <dt class="govuk-summary-list__key">Category</dt>
             <dd class="govuk-summary-list__value">-</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Add</a></dd>
           </div>
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Inspector band</dt>
-            <dd class="govuk-summary-list__value">3</dd>
+            <dt class="govuk-summary-list__key">Procedure</dt>
+            <dd class="govuk-summary-list__value">Written representations</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
           </div>
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Local planning authority name</dt>
-            <dd class="govuk-summary-list__value">Bristol City Council</dd>
+            <dt class="govuk-summary-list__key">Status</dt>
+            <dd class="govuk-summary-list__value">Under High Court Team</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
           </div>
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Has secondary local planning authority</dt>
+            <dt class="govuk-summary-list__key">Stage</dt>
+            <dd class="govuk-summary-list__value">Decision</dd>
+            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
+          </div>
+
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">LPA reference</dt>
+            <dd class="govuk-summary-list__value">BCC210005</dd>
+            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
+          </div>
+
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">Green belt</dt>
             <dd class="govuk-summary-list__value">No</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
           </div>
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Site address</dt>
-            <dd class="govuk-summary-list__value">
-                41A Klea Avenue<br>
-                Bristol<br>
-                BS1 2AB
-            </dd>
-            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
-          </div>
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Site coordinates</dt>
+            <dt class="govuk-summary-list__key">Health and safety issues</dt>
             <dd class="govuk-summary-list__value">-</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Add</a></dd>
           </div>
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Site visibility</dt>
-            <dd class="govuk-summary-list__value">Yes</dd>
+            <dt class="govuk-summary-list__key">CIL liable</dt>
+            <dd class="govuk-summary-list__value">No</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
           </div>
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Site area</dt>
-            <dd class="govuk-summary-list__value">Hectares: 12</dd>
-            <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
-          </div>
-
-          <div class="govuk-summary-list__row govuk-summary-list__row--no-actions">
-            <dt class="govuk-summary-list__key">Redetermined date</dt>
-            <dd class="govuk-summary-list__value">12 March 2026</dd>
-          </div>
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Pre-application advice</dt>
-            <dd class="govuk-summary-list__value">Yes - PINS</dd>
+            <dt class="govuk-summary-list__key">BNG exempt</dt>
+            <dd class="govuk-summary-list__value">No</dd>
             <dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change</a></dd>
           </div>
 
