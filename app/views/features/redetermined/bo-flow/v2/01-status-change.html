@@ -34,11 +34,6 @@
               checked: data['status'] == 'In progress'
             },
             {
-              value: "Redetermined (Applies to original cases only, not redetermined)",
-              text: "Redetermined (Applies to original cases only, not redetermined)",
-              checked: data['status'] == 'Redetermined (Applies to original cases only, not redetermined)'
-            },
-            {
               value: "Under High Court Team",
               text: "Under High Court Team",
               checked: data['status'] == 'Under High Court Team'
@@ -120,7 +115,7 @@
   
         {{ govukButton({
             text: "Save",
-            href: "/features/redetermined/bo-flow/02-redetermination-button-on-case-details"
+            href: "/features/redetermined/bo-flow/v2/02-redetermination-button-on-case-details"
         }) }}
     
 

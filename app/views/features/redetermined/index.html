@@ -6,9 +6,16 @@
 
 {% block beforeContent %}
 
-{{ govukBackLink({
-    text: "Back to upcoming features",
-    href: "/index#features"
+{{ govukBreadcrumbs({
+  items: [
+    {
+      text: "Upcoming features",
+      href: "/index#features"
+    },
+    {
+      text: "Feature: Redetermined cases"
+    }
+  ]
 }) }}
 
 {% endblock %}
@@ -39,67 +46,26 @@
     <li>show the original case's decision as quashed on the original front office page, with interim text saying a redetermined case is pending</li>
   </ol> 
 
-
-    {{ govukButton({
-      text: "Redetermination flow",
-      href: "/features/redetermined/bo-flow/01-status-change"
-    }) }}
-
     <h2 class="govuk-heading-m">Pages in this feature</h2>
 
     <h3 class="govuk-heading-s">Back office screens</h3>
 
-    <ol class="govuk-list govuk-list--number">
+    <p class="govuk-body">Redetermined flow:</p>
 
+    <ol class="govuk-list govuk-list--bullet">
       <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/01-status-change">Changing the status to Under High Court Team</a>
+        <a class="govuk-body" href="/features/redetermined/bo-flow/design-history">See design history</a>
       </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/02-redetermination-button-on-case-details">Redetermination button on case details</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/03-redetermination-warning">Redetermination warning page</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/04-case-redetermined">Case redetermined</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/05-view-documents">View documents on redetermined case</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/06-published-documents">Published documents on redetermined case</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/07-planning-application-folder">Planning application folder</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/08-rd-case">View the new case</a>
-      </li>
-
     </ol>
 
     <p class="govuk-body">Original decision date flow:</p>
 
-    <ol class="govuk-list govuk-list--number">
+    <ol class="govuk-list govuk-list--bullet">
       <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/01-navigate-to-outcome-tab">Navigate to outcome tab</a>
+        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/design-history">See design history</a>
       </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/02-what-date-was-the-original-decision-date">What was the original decision date?</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/03-original-decision-date-added">Original decision date added</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/04-change-original-decision-date">Change original decision date</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/05-original-decision-date-removed">Original decision date removed</a>
-      </li>
-      <li>
-        <a class="govuk-body" href="/features/redetermined/bo-flow/original-decision-date/06-original-decision-date-no-banner">Original decision date no banner</a>
-    </ol>
-
+    </ol>  
+  
     <h3 class="govuk-heading-s">Front office screens</h3>
 
     <ol class="govuk-list govuk-list--number">
