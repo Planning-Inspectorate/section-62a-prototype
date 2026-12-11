@@ -1,0 +1,48 @@
+{% extends "layouts/new/back-office.html" %}
+
+{% block pageTitle %}
+  Redetermine case - S62A/2026/0000002
+{% endblock %}
+
+{% block beforeContent %}
+
+{{ govukBackLink({
+    text: "Back",
+    href: "/features/redetermined/bo-flow/lbc/v1/01-linked-case-start"
+}) }}
+
+{% endblock %}
+
+{% block content %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <h1 class="govuk-heading-l">
+        <span class="govuk-caption-l">S62A/2026/0000002</span>
+        Redetermine application
+    </h1>
+
+    <div class="govuk-warning-text">
+        <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+        <strong class="govuk-warning-text__text">
+            <span class="govuk-visually-hidden">Warning</span> Redetermining will lock this case and the system will automatically:
+            
+            <ul class="govuk-list govuk-list--bullet govuk-list--spaced" style="margin-top: 12px;">
+                <li>create a new planning permission and listed building consent case</li>
+                <li>link the new cases with the references S62A/2026/0000002/RD and S62A/2026/0000002/LBC/RD</li>
+                <li>set both new cases' status to 'New' and copy the original cases' details</li>
+                <li>lock both cases, mark their decision as quashed, and set their status' to 'Redetermined'</li>
+                <li>show both cases' decisions as quashed on the original front office pages, with interim text saying the redetermined cases are pending</li>
+            </ul>
+
+        </strong>
+    </div>
+
+      {{ govukButton({
+        text: "Redetermine application",
+        href: "/features/redetermined/bo-flow/lbc/v1/03-planning-permission-original-success"
+      }) }}
+
+  </div>
+</div>
+{% endblock %}

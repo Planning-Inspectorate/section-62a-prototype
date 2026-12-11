@@ -1,0 +1,68 @@
+{% extends "layouts/new/back-office.html" %}
+
+{% block pageTitle %}
+  {% if errorList %}Error: {% endif %}When was the case ordered to be redetermined by the Court?
+{% endblock %}
+
+{% block beforeContent %}
+  {{ govukBackLink({ text: "Back", href: "/features/redetermined/bo-flow/v3/02-dates-tab" }) }}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+    {% if errorList %}
+      {{ govukErrorSummary({
+        titleText: "There is a problem",
+        errorList: errorList
+      }) }}
+    {% endif %}
+
+    <form class="form" action="/features/redetermined/bo-flow/v3/05-redetermination-button-on-case-details" method="post" novalidate>
+
+      {{ govukDateInput({
+        id: "court-redetermination-date",
+        namePrefix: "court-redetermination-date",
+        fieldset: {
+          legend: {
+            text: "When was the case ordered to be redetermined by the Court?",
+            isPageHeading: true,
+            classes: "govuk-fieldset__legend--l"
+          }
+        },
+        hint: {
+          text: "For example, 27 3 2007"
+        },
+        errorMessage: { text: errors.courtRedeterminationDate.text } if errors.courtRedeterminationDate else null,
+        
+        items: [
+          {
+            name: "day",
+            classes: "govuk-input--width-2" + (" govuk-input--error" if errors.day else ""),
+            value: data['court-redetermination-date-day']
+          },
+          {
+            name: "month",
+            classes: "govuk-input--width-2" + (" govuk-input--error" if errors.month else ""),
+            value: data['court-redetermination-date-month']
+          },
+          {
+            name: "year",
+            classes: "govuk-input--width-4" + (" govuk-input--error" if errors.year else ""),
+            value: data['court-redetermination-date-year']
+          }
+        ]
+      }) }}
+
+      {{ govukButton({
+        text: "Save"
+      }) }}
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
