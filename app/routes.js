@@ -84,6 +84,14 @@ applyAzureHostingFix();
 
 const router = govukPrototypeKit.requests.setupRouter();
 
+// express 4 middleware to ensure req.body is always defined, even if no body-parser middleware is used (express 5 fix)
+router.use((req, res, next) => {
+  if (!req.body) {
+    req.body = {};
+  }
+  next();
+});
+
 // mount bo-routers
 router.use('/', createCaseRouter);
 router.use('/', caseDetailsRouter);

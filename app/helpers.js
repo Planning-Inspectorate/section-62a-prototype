@@ -15,15 +15,15 @@ export const validAuthorities = [
 // ================================================================================ 
 export function getCase(req) {
   // 1. Look for 'reference' in the URL query, the body, or the session
-  const ref = req.query.reference || req.body.reference || req.session.data['reference'];
+  const ref = req.query?.reference || req.body?.reference || req.session?.data?.['reference'];
   
   // 2. Lock it into the session so future sub-pages remember what case we are editing
-  if (ref) {
+  if (ref && req.session?.data) {
     req.session.data['reference'] = ref;
   }
 
   // 3. Find and return the case
-  const cases = req.session.data['cases'] || [];
+  const cases = req.session?.data?.['cases'] || [];
   return cases.find(c => c.reference === ref);
 }
 
@@ -459,15 +459,17 @@ export function validateOptionalDecimalNumber(value, displayName, fieldName) {
 // ================================================================================ 
 export function getRepresentation(req) {
   // 1. Look for 'repRef' in the URL query, the body, or the session
-  const repRef = req.query.repRef || req.body.repRef || req.session.data['currentRepRef'];
+  const repRef = req.query?.repRef || req.body?.repRef || req.session?.data?.['currentRepRef'];
   
   if (!repRef) return null;
 
   // 2. Lock it into the session so future edit sub-pages remember what rep we are editing
-  req.session.data['currentRepRef'] = repRef;
+  if (req.session?.data) {
+    req.session.data['currentRepRef'] = repRef;
+  }
 
   // 3. Find and return the representation
-  const cases = req.session.data['cases'] || [];
+  const cases = req.session?.data?.['cases'] || [];
   
   for (const currentCase of cases) {
     if (currentCase.representations) {
