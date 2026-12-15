@@ -24,6 +24,9 @@
         <a class="govuk-tabs__tab" href="#feature-archive">Feature archive</a>
       </li>
       <li class="govuk-tabs__list-item">
+        <a class="govuk-tabs__tab" href="#design-history">Design history</a>
+      </li>
+      <li class="govuk-tabs__list-item">
         <a class="govuk-tabs__tab" href="#user-testing">User testing</a>
       </li>
     </ul>
@@ -51,31 +54,156 @@
           <h4 class="govuk-heading-s">Main site</h4>
             <ul class="govuk-list">
               <li>
-                <a href="/current-service/front-office/all-applications">Homepage (All Section 62A applications)</a>
+                <a href="/current-service/front-office/all-applications">All applications (Find a local planning application made to the Planning Inspectorate)</a>
               </li>
              </ul> 
 
-             <h4 class="govuk-heading-s">Pages under review</h4>
+             <details class="govuk-details">
+               <summary class="govuk-details__summary">
+                <span class="govuk-details__summary-text">
+                  Example cases
+                </span>
+              </summary>
+                <div class="govuk-details__text">
+                  <p class="govuk-body">These cases are organised in order of how a case would progress.</p>
+
+                    <ul class="govuk-list govuk-list--bullet">
+                    <li>
+                      <a href="/current-service/front-office/archived/s62a-2026-0000032/app-info">S62A/2026/0000032</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0000099/app-info">S62A/2026/0000099</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0048/app-info">S62A/2026/0048</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/archived/s62a-2026-0000105/app-info">S62A/2026/0000105</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0000222/app-info">S62A/2026/0000222</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0000342/app-info">S62A/2026/0000342</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0000385/app-info">S62A/2026/0000385</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0000400/app-info">S62A/2026/0000400</a>
+                    </li>
+                    <li>
+                      <a href="/current-service/front-office/testing/s62a-2026-0000417/app-info">S62A/2026/0000417</a>
+                    </li>
+                  </ul>
+                </div>
+            </details>
+
+             <h4 class="govuk-heading-s">Guidance and footer pages</h4>
              <ul class="govuk-list">
               <li>
-                <a href="">Detailed information</a>
+                <a href="/current-service/front-office/guidance">Guidance</a>
               </li>
               <li>
-                <a href="">Terms and conditions</a>
+                <a href="/current-service/front-office/static-pages/terms-and-conditions">Terms and conditions</a>
               </li>
               <li>
-                <a href="">Accessibility statement</a>
+                <a href="/current-service/front-office/static-pages/accessibility-statement">Accessibility statement</a>
               </li>
               <li>
-                <a href="">Cookies</a>
+                <a href="/current-service/front-office/static-pages/cookies">Cookies</a>
               </li>
               <li>
-                <a href="">Cookies - success message</a>
-              </li>
-              <li>
-                <a href="">Contact us</a>
+                <a href="/current-service/front-office/static-pages/contact">Contact us</a>
               </li>
             </ul>
+
+            <h4 class="govuk-heading-s">Make a representation (Have your say)</h4>
+
+            <details class="govuk-details">
+               <summary class="govuk-details__summary">
+                <span class="govuk-details__summary-text">
+                  Make a representation
+                </span>
+              </summary>
+                <div class="govuk-details__text">
+
+                   {{ govukButton({
+                      text: "Have your say",
+                      href: "/current-service/front-office/testing/s62a-2026-0048/have-your-say/01-who-are-you-submitting-a-representation-for"
+                    }) }}
+
+                    <ol class="govuk-list govuk-list--number">
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/01-who-are-you-submitting-a-representation-for">Who are you submitting a representation for</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/02-who-are-you-representing">Who are you representing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/03-are-you-acting-as-an-agent-on-behalf-of-a-client">Are you acting as an agent on behalf of a client</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/04-what-is-the-name-of-the-organisation-you-work-for">What is the name of the organisation you work for</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/05-what-is-your-name">What is your name</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/06-what-is-your-email-address">What is your email address</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/07-what-is-the-name-of-the-person-you-are-representing">What is the name of the person you are representing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/08-what-is-the-name-of-your-organisation-or-charity">What is the name of your organisation or charity</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/09-what-is-your-job-title-or-volunteer-role">What is your job title or volunteer role</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/10-what-is-the-full-name-of-the-organisation-or-charity-that-you-are-representing">What is the full name of the organisation or charity that you are representing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/11-does-the-group-have-a-name">Does the group have a name</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/12-what-is-the-name-of-the-group">What is the name of the group</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/13-what-is-the-name-of-the-first-person-you-are-representing">What is the name of the first person you are representing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/14-check-group-name-details">Check group name details</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/15-what-is-the-name-of-the-next-person-you-are-representing">What is the name of the next person you are representing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/16-have-you-got-attachments-to-support-your-comment">Have you got attachments to support your comment</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/17-add-your-comments">Add your comments</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/18-upload-supporting-attachments">Upload supporting attachments</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/19-would-you-like-to-attend-a-hearing">Would you like to attend a hearing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/check-your-answers">Check your answers</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/declaration">Declaration</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/front-office/testing/s62a-2026-0048/have-your-say/success">Success</a>
+                      </li>
+                    </ol>
+                </div>
+            </details>
+
 
         </div>
 
@@ -93,17 +221,17 @@
           <h4 class="govuk-heading-s">Case management</h4>
             <ul class="govuk-list">
               <li>
-                <a href="/current-service/back-office/cases">Cases</a>
+                <a href="/current-service/back-office/cases">All cases</a>
               </li>
               <li>
-                <a href="/current-service/back-office/tab-view/01-overview?reference=S62A/2026/0048">Case details (Tabbed view)</a>
+                <a href="/current-service/back-office/tab-view/01-overview?reference=S62A/2026/0048">Example application case (S62A/2026/0048)</a>
+              </li>
+              <li>
+                <a href="/current-service/back-office/tab-view/01-overview?reference=S62A/2026/0000049/PRE">Example pre-application case (S62A/2026/0000049/PRE)</a>
               </li>
             </ul>
             <h4 class="govuk-heading-s">Create a case</h4>
             <ul class="govuk-list">
-              <li>
-                <a href="/create-case-start"> Start a new case</a>
-              </li>
               <li>
                 <details class="govuk-details govuk-!-margin-0">
                   <summary class="govuk-details__summary">
@@ -111,127 +239,113 @@
                       Create a case
                     </span>
                   </summary>
+
                   <div class="govuk-details__text">
+
+                    {{ govukButton({
+                      text: "Create new case",
+                      href: "/create-case-start"
+                    }) }}
+                    
                     <ol class="govuk-list govuk-list--number">
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/0-application-stage">Is this a pre-application or an application?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/01-application-stage">Is this a pre-application or an application?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/0-application-classification">Is this a major or non-major application?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/02-has-pre-application-advice-been-requested-for-this-case">Has pre-application advice been requested for this case?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/1-application-type">What type of application is it?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/03-what-is-the-pre-application-reference-pins">What is the pre-application reference? (PINS)</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/2-1-lpa">Which local planning authority is this [application/pre-application advice] related to?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/04-what-is-the-pre-application-reference-council">What is the pre-application reference? (Council)</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/2-2-lpa-contact">What are the local planning authority's contact details?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/05-application-classification">Is this a major or non-major application?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/3-1-has-secondary-lpa">Does this application have a secondary local planning authority?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/06-application-type">What type of application is it?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/3-2-secondary-lpa-input">Which secondary local planning authority is this application related to?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/07-lpa">Which local planning authority is this [application/pre-application advice] related to?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/3-3-secondary-lpa-contact">What are the secondary local planning authority's contact details?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/08-lpa-contact">What are the local planning authority's contact details?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/4-1-has-agent">Is the applicant using an agent?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/09-has-secondary-lpa">Does this application have a secondary local planning authority?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/4-2-agent-org-name">What is the name of the agent organisation?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/10-secondary-lpa-input">Which secondary local planning authority is this application related to?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/4-3-agent-org-address">What is the address of the agent organisation?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/11-secondary-lpa-contact">What are the secondary local planning authority's contact details?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/4-4-agent-check">Check agent contact details</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/12-has-agent">Is the applicant using an agent?</a>
                       </li>
                       <li>
-                        <a
-                          href="/edit-agent-contact?">What are the agent's contact details?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/13-agent-org-name">What is the name of the agent organisation?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/agent-contact-remove?id=agent-">Do you want to remove this agent contact?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/14-agent-org-address">What is the address of the agent organisation?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/5-0-applicant-type?">Is the applicant an organisation or an individual?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/15-agent-check">Check agent contact details</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/5-1-applicant-check">Check applicant organisation details</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/16-agent-contact">What are the agent's contact details?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/edit-applicant-org">What is the name of the applicant organisation?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/17-agent-remove">Do you want to remove this agent contact?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/5-3-applicant-org-address">What is the address of the applicant organisation?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/18-applicant-type">Is the applicant an organisation or an individual?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/applicant-org-remove?id=org-">Do you want to remove this applicant organisation?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/19-applicant-check">Check applicant organisation details</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/6-1-applicant-contact-check">Check applicant contact details</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/20-applicant-org-name">What is the name of the applicant organisation?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/edit-applicant-contact">What are the applicant's contact details?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/21-applicant-org-address">What is the address of the applicant organisation?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/applicant-contact-remove?id=app-con-">Do you want to remove this applicant contact?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/22-applicant-org-remove">Do you want to remove this applicant organisation?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/7-site-address">What is the site address?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/23-applicant-contact-check">Check applicant contact details</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/8-site-coords">What are the coordinates of the site?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/24-applicant-contact">What are the applicant's contact details?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/9-site-area">What is the area of the site?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/25-applicant-contact-remove">Do you want to remove this applicant contact?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/10-dev-description">What is the description of the development?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/26-site-address">What is the site address?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/11-notification-received-date">When was the notification of intent submitted? (optional)</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/27-site-coords">What are the coordinates of the site?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/12-exp-submission-date">When is the [application/pre-application advice] expected to be submitted?</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/28-site-area">What is the area of the site?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/13-check-your-answers">Check your answers</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/29-dev-description">What is the description of the development?</a>
                       </li>
                       <li>
-                        <a
-                          href="/current-service/back-office/create-a-case/14-case-created-success">Case created</a>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/30-notification-received-date">When was the notification of intent submitted? (optional)</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/31-exp-submission-date">When is the [application/pre-application advice] expected to be submitted?</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/check-your-answers">Check your answers</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/create-a-case/success">Case created</a>
                       </li>
                     </ol>
                   </div>
@@ -239,7 +353,10 @@
               </li>
             </ul>
 
-          <h4 class="govuk-heading-s">Written representations (links being updated)</h4>
+          <h4 class="govuk-heading-s">Written representations</h4>
+
+          <p class="govuk-body">To interact with pages for viewing, editing, reviewing, reinstating, and withdrawing representations, create one first.</p>
+
           <ul class="govuk-list">
             <li>
               <a href="/current-service/back-office/tab-view/06-representations?reference=S62A/2026/0048">Representations tab</a>
@@ -247,149 +364,164 @@
             <li>
               <a href="/current-service/back-office/manage-representations/manage-representations?reference=S62A/2026/0048">Manage representations</a>
             </li>
-             <li>
-              <a href="/add-a-representation-start">Add a representation</a>
-            </li>
+
+            <details class="govuk-details govuk-!-margin-0">
+                  <summary class="govuk-details__summary">
+                    <span class="govuk-details__summary-text">
+                      Add a representation
+                    </span>
+                  </summary>
+
+                  <div class="govuk-details__text">
+
+                    {{ govukButton({
+                      text: "Add a representation",
+                      href: "/add-a-representation-start"
+                    }) }}
+                    
+                    <ol class="govuk-list govuk-list--number">
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/01-date-the-representation-was-received">Date the representation was received</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/02-how-was-this-representation-received">How was this representation received</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/03-reason-for-not-using-online-service">Reason for not using online service</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/04-type-of-representation-submitted">Type of representation submitted</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/05-source-of-the-representation">Source of the representation</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/06-name-of-the-person-submitting-the-representation">Name of the person submitting the representation</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/06a-does-the-interested-party-want-their-name-obscured">Does the interested party want their name obscured</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/07-preferred-contact-method">Preferred contact method</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/08-email-address-provided">Email address provided</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/09-postal-address-provided">Postal address provided</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/10-written-representation-submitted">Written representation submitted</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/11-would-you-like-to-be-heard-at-a-hearing">Would you like to be heard at a hearing</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/12-are-there-any-attachments">Are there any attachments</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/13-upload-attachments">Upload attachments</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/14-representation-made-on-behalf-of">Representation made on behalf of</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/15-was-the-representation-submitted-by-an-agent">Was the representation submitted by an agent</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/16-name-of-agents-organisation">Name of agent's organisation</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/17-name-of-the-individual-being-represented">Name of the individual being represented</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/18-name-of-senders-organisation-or-charity">Name of sender's organisation or charity</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/19-senders-job-title-or-role">Sender's job title or role</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/20-name-of-organisation-or-charity-being-represented">Name of organisation or charity being represented</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/21-group-name">Group name</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/22-check-group-name-details">Check group name details</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/23-name-of-person-in-the-group">Name of person in the group</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/check-your-answers">Check your answers</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-representations/add-a-representation/success-representation-added">Representation added</a>
+                      </li>
+                    </ol>
+
+                  </div>
+                </details>
+              </li>
+          </ul>
+
+          <h4 class="govuk-heading-s">File and folder management</h4>
+
+          <ul class="govuk-list">
             <li>
-              <a href="">View representation</a>
-            </li>
+              <details class="govuk-details govuk-!-margin-0">
+                  <summary class="govuk-details__summary">
+                    <span class="govuk-details__summary-text">
+                      Managing files
+                    </span>
+                  </summary>
+
+                  <div class="govuk-details__text">
+
+                    <p class="govuk-body">To delete, move, publish, unpublish, rename or search, upload files first.</p>
+
+                    {{ govukButton({
+                      text: "Upload files",
+                      href: "/current-service/back-office/manage-documents/upload-files/c1-root-1?ref=S62A/2026/0048"
+                    }) }}
+
+                  </div>
+                </details>
+              </li>
+
             <li>
-              <a href="">Reinstate representation</a>
-            </li>
-            <li>
-                    <details class="govuk-details govuk-!-margin-0">
-                      <summary class="govuk-details__summary">
-                        <span class="govuk-details__summary-text">Withdraw representation</span></summary>
-                      <div class="govuk-details__text">
-                        <ol class="govuk-list">
-                          <li>
-                            <a class="govuk-link" href="">Date received</a>
-                          </li>
-                        </ol>
-                      </div>
-                    </details>
-                  </li>
-                  <li>
-                    <details class="govuk-details govuk-!-margin-0">
-                      <summary class="govuk-details__summary">
-                        <span class="govuk-details__summary-text">Review representation</span></summary>
-                      <div class="govuk-details__text">
-                        <ol class="govuk-list">
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Review representation</a>
-                          </li>
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Task list (incomplete)</a>
-                          </li>
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Review decision</a>
-                          </li>
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Task list (accepted)</a>
-                          </li>
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Task list (rejected)</a>
-                          </li>
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Redact representation</a>
-                          </li>
-                          <li class="govuk-body">
-                            <a href="" class="govuk-link">Redact check</a>
-                          </li>
-                        </ol>
-                      </div>
-                    </details>
-                  </li>
-                  <li>
-                    <details class="govuk-details govuk-!-margin-0">
-                      <summary class="govuk-details__summary">
-                        <span class="govuk-details__summary-text">Edit representation</span></summary>
-                      <div class="govuk-details__text">
-                        <ol class="govuk-list">
-                          <li>
-                            <a class="govuk-link" href="">Date received</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">How was this representation recieved?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Reason for not using online service (optional)</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Type of rep</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Source of the representation</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Does the interested party want their name to be withheld?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Who are you submitting a representation for?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Who are you representing?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is your name?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is your email address?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is the name of your organisation or charity?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Are you acting as an agent on behalf of a client?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is your job title or volunteer role?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is the name of the organisation you work for?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is your email address?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is the name of the person you are representing?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is the full name of the organisation or charity that you are representing?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Does the group have a name? (optional)</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Check group name details</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What is the name of the person you are representing?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">What do you want to say about this application?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Do you want to include any supporting attachments with your comment?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Upload supporting attachments</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Would you like to be heard at a hearing?</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Check your answers</a>
-                          </li>
-                          <li>
-                            <a class="govuk-link" href="">Success</a>
-                          </li>
-                        </ol>
-                      </div>
-                    </details>
-                  </li>
-                </ul>
-          
+              <details class="govuk-details govuk-!-margin-0">
+                  <summary class="govuk-details__summary">
+                    <span class="govuk-details__summary-text">
+                      Managing folders
+                    </span>
+                  </summary>
+
+                  <div class="govuk-details__text">
+
+                    {{ govukButton({
+                      text: "Create a folder",
+                      href: "/current-service/back-office/manage-documents/create-folder?ref=S62A/2026/0048&parentId=root"
+                    }) }}
+                    
+                    <ul class="govuk-list govuk-list--bullet">
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-documents/folder/c1-root-1?ref=S62A/2026/0048">View a folder</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-documents/create-folder?ref=S62A/2026/0048&parentId=c1-root-1">Create a subfolder</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-documents/delete-folder/c1-sub-3?ref=S62A/2026/0048">Delete a subfolder</a>
+                      </li>
+                      <li>
+                        <a class="govuk-link" href="/current-service/back-office/manage-documents/rename-folder/c1-root-2?ref=S62A/2026/0048">Rename a subfolder</a>
+                      </li>
+                    </ul>
+
+                  </div>
+                </details>
+              </li>
           </ul>
 
           </div>
@@ -404,7 +536,7 @@
       <ul class="govuk-task-list">
         <h2 class="govuk-heading-l">Upcoming features</h2>
 
-        <p class="govuk-body">These features are being defined or designs are in progress.</p>
+        <p class="govuk-body">These features or implementations are the next to be developed.</p>
 
         <li class="govuk-task-list__item govuk-task-list__item--with-link">
           <div class="govuk-task-list__name-and-hint">
@@ -413,7 +545,18 @@
         </div>
           </div>
           <div class="govuk-task-list__status">
-            <strong class="govuk-tag govuk-tag--yellow" style="max-width: none; white-space: nowrap;">Designs reviewed</strong>
+            <strong class="govuk-tag govuk-tag--green" style="max-width: none; white-space: nowrap;">Designs reviewed</strong>
+          </div>
+        </li>
+
+        <li class="govuk-task-list__item govuk-task-list__item--with-link">
+          <div class="govuk-task-list__name-and-hint">
+            <a class="govuk-link govuk-task-list__link" href="features/aligning-error-messages">Aligning error messages</a>
+            <div class="govuk-task-list__hint">Aliging the error messages across the Crown Development and Section 62A services
+        </div>
+          </div>
+          <div class="govuk-task-list__status">
+            <strong class="govuk-tag govuk-tag--blue" style="max-width: none; white-space: nowrap;">In progress</strong>
           </div>
         </li>
 
@@ -478,6 +621,60 @@
       </div>
 
 
+
+      <!--DESIGN HISTORY-->
+
+     <div class="govuk-tabs__panel" id="design-history">
+      <ul class="govuk-task-list">
+        <h2 class="govuk-heading-l">Design history</h2>
+
+        <p class="govuk-body">View the design iterations and find the mural and its associated pages.</p>
+
+        <div class="govuk-button-group">
+
+        {{govukButton ({
+          classes: "govuk-button--secondary",
+          text: "BO Mural",
+          href: "https://app.mural.co/t/allpins6990/m/allpins6990/1778077962144/14f49df571a9a64f59d41d88d237dab2f664e4e5?wid=0-1780501474661"
+        })}}
+
+        {{govukButton ({
+          classes: "govuk-button--secondary",
+          text: "FO Mural",
+          href: "https://app.mural.co/t/allpins6990/m/allpins6990/1793291712616/5a18e59ae2d78137f1704229924a981d9a2dbe1c"
+        })}}
+
+        </div>
+
+        <li class="govuk-task-list__item govuk-task-list__item--with-link">
+          <div class="govuk-task-list__name-and-hint">
+            <a class="govuk-link govuk-task-list__link" href="">Create a case</a>
+            <div class="govuk-task-list__hint">Creating a new application or pre-application advice case
+        </div>
+          </div>
+          <div class="govuk-task-list__status">
+            <strong class="govuk-tag govuk-tag--blue" style="max-width: none; white-space: nowrap;">Back office</strong>
+          </div>
+        </li>
+
+        <li class="govuk-task-list__item govuk-task-list__item--with-link">
+          <div class="govuk-task-list__name-and-hint">
+            <a class="govuk-link govuk-task-list__link" href="">View and edit case</a>
+            <div class="govuk-task-list__hint">Editing an existing case via tab view
+        </div>
+          </div>
+          <div class="govuk-task-list__status">
+            <strong class="govuk-tag govuk-tag--blue" style="max-width: none; white-space: nowrap;">Back office</strong>
+          </div>
+        </li>
+ 
+
+      </ul>
+      </div>
+
+      
+
+
      <!--USER TESTING-->
 
      <div class="govuk-tabs__panel" id="user-testing">
@@ -489,7 +686,7 @@
         <h3 class="govuk-heading-m">Case used for testing</h3>
             <ul class="govuk-list">
               <li>
-                <a href="/current-service/front-office/testing/s62a-2026-0048/app-info">S62A/2026/0048 - Mock ongoing case</a>
+                <a href="/current-service/front-office/testing/s62a-2026-0048/app-info">S62A/2026/0048 - Mock case with open consultation period (Have your say)</a>
               </li>
             </ul>
 
@@ -502,7 +699,7 @@
         </div>
           </div>
           <div class="govuk-task-list__status">
-            <strong class="govuk-tag govuk-tag--blue">In progress</strong>
+            <strong class="govuk-tag govuk-tag--green">Done</strong>
           </div>
         </li>
 
